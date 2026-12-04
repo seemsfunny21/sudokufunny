@@ -135,3 +135,6 @@ input[type=radio],input[type=checkbox]{accent-color:#49a9ff;width:17px;height:17
 
 /* Same desktop hero height as the other Applications banners. */
 @media(min-width:761px){.hero{height:150px}}
+
+/* Center-first typography. Existing explicit left/right rules remain for readable tables, long instructions and icon-led rows. */
+body { text-align: center; }
